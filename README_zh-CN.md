@@ -32,6 +32,7 @@
 ## 标定与工具
 
 - [fport/so101-calibrator](https://github.com/fport/so101-calibrator) — 终端里的 SO-101 分步标定：检查电机 ID、供电电压、运动范围和关节方向，每次标定都保存为一个版本，并导出 LeRobot 文件。自带模拟机械臂。
+- [abdumutalipabay0/what-moved](https://github.com/abdumutalipabay0/what-moved) — 找出 LeRobot 数据集里固定相机从哪个 episode 之后动过，可与评测录制或实时画面对比，并提示该往哪个方向转回去。在浏览器里直接用，也支持本地文件夹。
 
 ## 仿真与 ROS
 
