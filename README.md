@@ -45,6 +45,7 @@ Contributions welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Star counts ar
 - [aalmuzairee/squint](https://github.com/aalmuzairee/squint) — visual SAC with sim-to-real on a real SO-101: reach/lift/place/stack solved in minutes of training.
 - [MuammerBay/SO-ARM101_MoveIt_IsaacSim](https://github.com/MuammerBay/SO-ARM101_MoveIt_IsaacSim) — earlier MoveIt integration (superseded by the Isaac Lab repo above).
 - Datasets: search `so100`/`so101` on the `lerobot` org for community teleop datasets usable for pretraining.
+- [Kalanos Grader](https://github.com/KalanosAI/kalanos) — Local Apache-2.0 CLI for auditing LeRobot SO-100/101 recordings before training, with episode-level findings and check coverage.
 
 ## Agents & Harnesses (emerging)
 
