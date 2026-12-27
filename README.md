@@ -32,6 +32,7 @@ Contributions welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Star counts ar
 ## Calibration & Tools
 
 - [fport/so101-calibrator](https://github.com/fport/so101-calibrator) — step-by-step SO-101 calibration in the terminal: checks motor ids, supply voltage, ranges and joint directions, keeps every calibration as a version and exports LeRobot files. Includes a simulated arm.
+- [abdumutalipabay0/what-moved](https://github.com/abdumutalipabay0/what-moved) — finds after which episode a fixed camera moved in a LeRobot recording, compares the recording with an evaluation run or the live camera, and shows which way to turn the camera back. Runs in the browser; local folders work too.
 
 ## Simulation & ROS
 
